@@ -1,0 +1,7 @@
+venv/
+.idea/
+__pycache__/
+*.pyc
+source_code/alpr_starter.backup.py
+TODO.md
+TODO.md

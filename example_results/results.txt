@@ -1,0 +1,175 @@
+07_night_rain.jpg
+{
+  "plate": "FX85THGP",
+  "confidence": 0.99,
+  "timestamp": "2026-12-11T10:12:47+02:00",
+  "status": "success",
+  "raw_read": "FX85THGP",
+  "format": "exact",
+  "ocr_confidence": 0.99,
+  "detector_confidence": 0.83
+}
+08_harsh_sun.jpg
+{
+  "plate": "FX85THGP",
+  "confidence": 0.9,
+  "timestamp": "2026-12-11T10:12:47+02:00",
+  "status": "success",
+  "raw_read": "FX85THGP",
+  "format": "exact",
+  "ocr_confidence": 0.9,
+  "detector_confidence": 0.73
+}
+09_overcast.jpg
+{
+  "plate": "FX85THGP",
+  "confidence": 0.9,
+  "timestamp": "2026-12-11T10:12:47+02:00",
+  "status": "success",
+  "raw_read": "FX85THG",
+  "format": "corrected",
+  "ocr_confidence": 1.0,
+  "detector_confidence": 0.8
+}
+10_parking_garage.jpg
+{
+  "plate": "FX85THGP",
+  "confidence": 0.97,
+  "timestamp": "2026-12-11T10:12:47+02:00",
+  "status": "success",
+  "raw_read": "FX85THGP",
+  "format": "exact",
+  "ocr_confidence": 0.97,
+  "detector_confidence": 0.84
+}
+11_parking_garage_2.jpg
+{
+  "plate": "FX85THGP",
+  "confidence": 0.9,
+  "timestamp": "2026-12-11T10:12:47+02:00",
+  "status": "success",
+  "raw_read": "FX85THG",
+  "format": "corrected",
+  "ocr_confidence": 1.0,
+  "detector_confidence": 0.74
+}
+12_shadowed.jpg
+{
+  "plate": "FX85THGP",
+  "confidence": 0.93,
+  "timestamp": "2026-12-11T10:12:47+02:00",
+  "status": "success",
+  "raw_read": "FX85THGP",
+  "format": "exact",
+  "ocr_confidence": 0.93,
+  "detector_confidence": 0.71
+}
+13_no_plate_side_view.jpg
+{
+  "plate": null,
+  "confidence": 0.0,
+  "timestamp": "2026-12-11T10:12:48+02:00",
+  "status": "no_plate_detected"
+}
+14_no_car.jpg
+{
+  "plate": null,
+  "confidence": 0.0,
+  "timestamp": "2026-12-11T10:12:48+02:00",
+  "status": "no_plate_detected"
+}
+15_corrupt.jpg
+{
+  "plate": null,
+  "confidence": 0.0,
+  "timestamp": "2026-12-11T10:12:48+02:00",
+  "status": "error",
+  "reason": "invalid_or_corrupt_image"
+}
+image1.jpeg
+{
+  "plate": "107RAMGP",
+  "confidence": 0.79,
+  "timestamp": "2026-12-11T10:12:48+02:00",
+  "status": "success",
+  "raw_read": "107RAMGP",
+  "format": "personalised",
+  "ocr_confidence": 0.99,
+  "detector_confidence": 0.45
+}
+image2.jpeg
+{
+  "plate": null,
+  "confidence": 0.69,
+  "timestamp": "2026-12-11T10:12:48+02:00",
+  "status": "low_confidence",
+  "raw_read": "MX80GHG",
+  "format": "corrected",
+  "ocr_confidence": 0.77,
+  "detector_confidence": 0.53
+}
+image3.jpeg
+{
+  "plate": null,
+  "confidence": 0.57,
+  "timestamp": "2026-12-11T10:12:48+02:00",
+  "status": "low_confidence",
+  "raw_read": "KV69KYG",
+  "format": "corrected",
+  "ocr_confidence": 0.64,
+  "detector_confidence": 0.43
+}
+image4.jpeg
+{
+  "plate": null,
+  "confidence": 0.0,
+  "timestamp": "2026-12-11T10:12:49+02:00",
+  "status": "low_confidence",
+  "raw_read": "DS89FY",
+  "format": null,
+  "ocr_confidence": 0.4,
+  "detector_confidence": 0.43
+}
+image5.jpeg
+{
+  "plate": "CB68PZZN",
+  "confidence": 0.86,
+  "timestamp": "2026-12-11T10:12:49+02:00",
+  "status": "success",
+  "raw_read": "CB68PZZN",
+  "format": "exact",
+  "ocr_confidence": 0.86,
+  "detector_confidence": 0.28
+}
+image6.jpeg
+{
+  "plate": "BB39DKZN",
+  "confidence": 0.99,
+  "timestamp": "2026-12-11T10:12:49+02:00",
+  "status": "success",
+  "raw_read": "BB39DKZN",
+  "format": "exact",
+  "ocr_confidence": 0.99,
+  "detector_confidence": 0.22
+}
+
+SUMMARY
+Image                       Expected   Detected   Conf  Status             Result
+---------------------------------------------------------------------------------
+07_night_rain.jpg           FX85THGP   FX85THGP   0.99  success            Pass
+08_harsh_sun.jpg            FX85THGP   FX85THGP   0.9   success            Pass
+09_overcast.jpg             FX85THGP   FX85THGP   0.9   success            Pass
+10_parking_garage.jpg       FX85THGP   FX85THGP   0.97  success            Pass
+11_parking_garage_2.jpg     FX85THGP   FX85THGP   0.9   success            Pass
+12_shadowed.jpg             FX85THGP   FX85THGP   0.93  success            Pass
+13_no_plate_side_view.jpg   NONE       None       0.0   no_plate_detected  Pass
+14_no_car.jpg               NONE       None       0.0   no_plate_detected  Pass
+15_corrupt.jpg              NONE       None       0.0   error              Pass
+image1.jpeg                 107RAMGP   107RAMGP   0.79  success            Pass
+image2.jpeg                 MX89GHGP   None       0.69  low_confidence     Fail (rejected)
+image3.jpeg                 KV69KYGP   None       0.57  low_confidence     Fail (rejected)
+image4.jpeg                 DS89FYGP   None       0.0   low_confidence     Fail (rejected)
+image5.jpeg                 CB68PZZN   CB68PZZN   0.86  success            Pass
+image6.jpeg                 BB39DKZN   BB39DKZN   0.99  success            Pass
+
+Passed 12 of 15  |  wrong plates returned: 0

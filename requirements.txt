@@ -1,0 +1,9 @@
+# Pinned versions: OCR results on borderline plates can change between library
+# versions, so these are the versions the test results were produced with.
+fast-plate-ocr[onnx]==1.1.0
+onnxruntime==1.29.0
+numpy==2.5.3
+opencv-python==5.0.0.93
+torch==2.15.0
+torchvision==0.29.2
+ultralytics==8.4.230
